@@ -1,12 +1,12 @@
 {
-  "id" : "app-reading-room-3.1.0-SNAPSHOT.100200000011943",
+  "id" : "app-reading-room-3.1.0-SNAPSHOT.100200000011962",
   "name" : "app-reading-room",
-  "version" : "3.1.0-SNAPSHOT.100200000011943",
+  "version" : "3.1.0-SNAPSHOT.100200000011962",
   "description" : "Application for Reading Room installation",
   "modules" : [ {
-    "id" : "mod-reading-room-2.1.0-SNAPSHOT.2125",
+    "id" : "mod-reading-room-2.1.0-SNAPSHOT.2136",
     "name" : "mod-reading-room",
-    "version" : "2.1.0-SNAPSHOT.2125"
+    "version" : "2.1.0-SNAPSHOT.2136"
   } ],
   "uiModules" : [ {
     "id" : "folio_reading-room-3.1.1099000000000201",
@@ -23,7 +23,7 @@
     "preRelease" : "only"
   } ],
   "moduleDescriptors" : [ {
-    "id" : "mod-reading-room-2.1.0-SNAPSHOT.2125",
+    "id" : "mod-reading-room-2.1.0-SNAPSHOT.2136",
     "name" : "Manage reading room and its related access",
     "requires" : [ {
       "id" : "service-points",
@@ -126,7 +126,7 @@
       "description" : "Get access log collection"
     } ],
     "launchDescriptor" : {
-      "dockerImage" : "folioci/mod-reading-room:2.1.0-SNAPSHOT.2125",
+      "dockerImage" : "folioci/mod-reading-room:2.1.0-SNAPSHOT.2136",
       "dockerPull" : true,
       "env" : [ {
         "name" : "JAVA_OPTIONS",
